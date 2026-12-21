@@ -1,4 +1,4 @@
-**[日本語](#日本語) | [English](#english)**
+**[日本語](#user-content-日本語) | [English](#user-content-english)**
 
 ## 日本語
 
