@@ -26,6 +26,7 @@
 ![鳴くかを聞く箱](images/mahjong_call.png)
 
 - ほかの人が捨てた牌で鳴ける（ポン、チー、カン、ロン）ときは、箱で聞きます。MULTI か指で選びます。
+- ボタンの右の端に、鳴く牌が小さい絵で出ます（チーは手の中の 2 枚）。上の画面は、白をポンするかを聞いているところです。
 
 ## 対局（半分の画面）
 
@@ -69,6 +70,7 @@ Riichi mahjong, you against 3 CPU players. You can also play 4 players with othe
 ![The call box](images/mahjong_call.png)
 
 - When a tile another player discards can be called (pon, chi, kan, ron), a box asks. Choose with MULTI or by touch.
+- A button shows the tile it calls as a small picture at its right end (for chi, the two from your hand). Above, the box asks whether to pon the white dragon.
 
 ## A game (half screen)
 
