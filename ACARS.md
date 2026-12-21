@@ -1,3 +1,7 @@
+**[日本語](#日本語) | [English](#english)**
+
+<a id="日本語"></a>
+
 # ACARS RX List
 
 AM で受けた音から、航空機の ACARS（VHF、2400 bps）の電文を取り出して一覧にします。受信だけで、送信はしません。IC-705 だけです。
@@ -25,3 +29,35 @@ AM で受けた音から、航空機の ACARS（VHF、2400 bps）の電文を取
 - `IC-705\ACARS\REG.BIN`：機体記号の国の旗（`tools/acars` で作る）。
 - `IC-705\ACARS\ACDB.BIN`：機体のデータ（あれば詳細に出す）。
 - 位置は GPS、なければ設定の緯度・経度を使います。
+
+---
+
+<a id="english"></a>
+
+# ACARS RX List
+
+Takes aircraft ACARS messages (VHF, 2400 bps) out of the audio received in AM and lists them. Receive only, it never transmits. IC-705 only.
+
+> The screens were taken in the IC-705 emulator (the received signals are test signals).
+
+![The ACARS list](images/acars_list.png)
+
+## The screen
+
+- Left: a radar scope (you in the middle, aircraft whose position is known). The number at the top left (400km) is the range.
+- Right: the aircraft received (registration, flight, time, distance).
+- Bottom: [DETAIL], the frequency, the clock, [▲] [▼].
+
+## Use
+
+- When started away from the ACARS frequency (131.450 MHz by default) it asks "TUNE 131.450 MHz AM?"; only with YES are the frequency and AM set, the way the radio's own controls set them.
+- Touching the frequency on the bottom line asks for the next frequency.
+- Choose a row and press [DETAIL] for the text of that aircraft's last message.
+
+![ACARS detail](images/acars_detail.png)
+
+## Data on the SD card
+
+- `IC-705\ACARS\REG.BIN`: the flag of the registration's country (made by `tools/acars`).
+- `IC-705\ACARS\ACDB.BIN`: aircraft data (shown in the detail when present).
+- The position is the GPS's, else the latitude and longitude in the settings.

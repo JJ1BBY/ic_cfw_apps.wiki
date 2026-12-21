@@ -1,3 +1,7 @@
+**[日本語](#日本語) | [English](#english)**
+
+<a id="日本語"></a>
+
 # 位置表示（GEOLOC）
 
 今の位置から、市区町村、町丁、JCC、SOTA・POTA の区域などを引いて、全画面に出します。受信も送信もしません。IC-705 だけです。
@@ -15,3 +19,25 @@
 ## 使うデータ（SD カード）
 
 - `IC-705\GEO\` の表（市区町村、町丁、SOTA・POTA の区域）。`tools/geodata` で、公開のデータから作ります。
+
+---
+
+<a id="english"></a>
+
+# Position display (GEOLOC)
+
+Looks up the city, town block, JCC, and SOTA / POTA areas for the current position and shows them on the whole screen. It neither receives nor transmits. IC-705 only.
+
+> The screen was taken in the IC-705 emulator.
+
+![GEOLOC](images/geoloc.png)
+
+## Use
+
+- Open it from the launcher (GEOLOC) or with its key (M.SCOPE by default); close it with EXIT or the same key.
+- [▲] [▼] on the right change the page.
+- The position is the GPS's, else the one in the settings.
+
+## Data on the SD card
+
+- The tables in `IC-705\GEO\` (cities, town blocks, SOTA / POTA areas), made from public data by `tools/geodata`.

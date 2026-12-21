@@ -1,3 +1,7 @@
+**[日本語](#日本語) | [English](#english)**
+
+<a id="日本語"></a>
+
 # APRS（RX / MSG / PLUS / IGATE）
 
 FM で受けた音から APRS（1200 bps）のパケットを取り出し、画面の下の帯に受けた局の一覧を出します。IC-705 だけです。4 つのアプリは受信の部分が同じで、足した機能が違います。
@@ -48,3 +52,58 @@ FM で受けた音から APRS（1200 bps）のパケットを取り出し、画�
 
 - ［NET］のページで［NET: ON］にすると、設定のサーバーにログインし、まわりの局を一覧と地図に別の色で出します。
 - サーバーがパスコードを認めたときだけ［IGATE: ON］にでき、電波で受けたパケットを APRS-IS へ送ります。電波の送信はしません。
+
+---
+
+<a id="english"></a>
+
+# APRS (RX / MSG / PLUS / IGATE)
+
+Takes APRS (1200 bps) packets out of the audio received in FM and lists the stations heard in a band at the bottom of the screen. IC-705 only. The four apps share the receiving part and differ in what they add.
+
+| App | Adds | Transmits |
+| --- | --- | --- |
+| APRS RX | list, DETAIL, map, beacons sent by hand | yes (beacons) |
+| APRS MSG | messages ([MSG] in the place of the map) | yes (messages, beacons) |
+| APRS PLUS | automatic beacons ([AUTO]) | yes (beacons, messages) |
+| APRS IGATE | the radio's WLAN to APRS-IS (a receive-only I-gate) | no |
+
+> The screens were taken in the IC-705 emulator (the received signals are test signals).
+
+![The APRS list](images/aprs_list.png)
+
+## List and DETAIL
+
+- Each row: time, station, distance and direction, the start of the comment (newest first). A message to you is shown in orange.
+- Choose a row and press [DETAIL]: position, grid, speed, the whole comment, the raw packet.
+- Packets received are written to `IC-705\APRS\LOG.TXT` (the folder must exist).
+- When started away from 144.660 MHz (setting freq) it asks "TUNE 144.660 MHz FM?"; only with YES is it set.
+
+## The map (APRS RX)
+
+![The APRS map](images/aprs_map.png)
+
+- [MAP] opens the full-screen map: [+] [−] the scale, [GPS] centres on you, drag with a finger.
+- The map is `IC-705\APRS\MAP.BIN` on the SD card (made from OpenStreetMap data by `tools/aprsmap`).
+
+## Messages (APRS MSG)
+
+![APRS MSG](images/aprsmsg.png)
+
+- The [MSG] page shows messages received and sent. [NEW] and [REPLY] write one with the keyboard (up to 67 characters) and send it.
+- Numbered messages to you are acknowledged.
+
+## The transmit page (APRS RX, MSG, PLUS)
+
+![The APRS transmit page](images/aprsplus_tx.png)
+
+- On the [TX] page, switch transmitting on, then send a beacon. Transmitting is off again at every start.
+- APRS PLUS sends beacons by itself with [AUTO] (interval: setting beacon; SMART follows the speed).
+- It waits for a free channel and sends by replacing the audio of the radio's voice-TX memory. The frequency range is never touched.
+
+## APRS IGATE
+
+![APRS IGATE](images/aprsigate_net.png)
+
+- [NET: ON] on the [NET] page logs in to the server of the settings and shows the stations around in the list and on the map in another colour.
+- [IGATE: ON] is possible only when the server accepts the passcode; packets received over the air are then sent to APRS-IS. It never transmits over the air.

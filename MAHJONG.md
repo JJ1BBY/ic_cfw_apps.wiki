@@ -1,3 +1,7 @@
+**[日本語](#日本語) | [English](#english)**
+
+<a id="日本語"></a>
+
 # MAHJONG（4 人麻雀）
 
 自分と CPU 3 人で打つリーチ麻雀です。DV（IC-705）または FM の卓で、ほかの無線機と 4 人で打つこともできます。
@@ -25,3 +29,35 @@
 
 - `IC-705\MJTILES.BIN`：牌の絵（`tools/mahjong` で作る。なければ文字の牌）。
 - 途中の対局は `MJSAVE.BIN`、上位 10 位は `MJHISC.BIN` に保存します。
+
+---
+
+<a id="english"></a>
+
+# MAHJONG (4-player mahjong)
+
+Riichi mahjong, you against 3 CPU players. You can also play 4 players with other radios on a DV (IC-705) or FM table.
+
+> The screens were taken in the IC-705 emulator.
+
+![The MAHJONG menu](images/mahjong_menu.png)
+
+## The menu
+
+- Turn MULTI to choose, press it to decide.
+- CONTINUE (the saved game), NEW GAME, RULES, HIGH SCORES, DV TABLE (FM TABLE on the IC-7300).
+- EXIT closes it (the game is saved).
+
+## A game (half screen)
+
+![MAHJONG on half the screen](images/mahjong_half.png)
+
+- A game can use the whole screen or half of it. On the whole screen, touch the top bar or press M.SCOPE for half the screen; on half the screen, touch [FULL] at the right of the bar (or the top bar) for the whole screen.
+- On half the screen the radio's frequency, meter and so on stay visible above; the keys and dials stay the radio's (tiles are discarded by touch).
+- On the whole screen, turn MULTI to choose a tile and press it or touch the tile to discard. Calls and ron are asked in a box.
+- To close it from half the screen, choose MAHJONG again in the launcher (the game is saved).
+
+## Data on the SD card
+
+- `IC-705\MJTILES.BIN`: the tile pictures (made by `tools/mahjong`; without it, text tiles).
+- The game in progress is saved in `MJSAVE.BIN`, the top 10 in `MJHISC.BIN`.

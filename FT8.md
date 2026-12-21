@@ -1,3 +1,7 @@
+**[日本語](#日本語) | [English](#english)**
+
+<a id="日本語"></a>
+
 # FT8 / FT4
 
 受信の音から FT8 または FT4 を解読し、画面の下の帯に出します。CQ への応答など、交信もできます（送信の設定が入のとき）。
@@ -30,3 +34,40 @@
 ## IC-7300 では
 
 - モードの一覧（左上のモードを触る）の右上に［FT8］ボタンが出ます。押すと、本体のプリセット「2: FT8」を読み込んで始めます。もう一度押すと止めて、前のプリセットに戻します。
+
+---
+
+<a id="english"></a>
+
+# FT8 / FT4
+
+Decodes FT8 or FT4 from the received audio and shows it in a band at the bottom of the screen. It can also make QSOs, such as answering a CQ (when its transmit setting is on).
+
+> The screens were taken in the IC-705 emulator (the received signals are test signals).
+
+![The FT8 band](images/ft8_band.png)
+
+## The band (bottom of the screen)
+
+- Top line: the mode, the time (the start of the slot), the number decoded, the frequency.
+- Each row: the audio frequency (Hz), the strength (dB), the message. CQs are blue.
+- With `IC-705\FT8\CTY.BIN` on the SD card, the country is shown at the right of CQ rows (made by `tools/ft8cty`).
+
+## The panel (list and controls)
+
+A long press on the band opens the full-screen panel.
+
+![The FT8 panel](images/ft8_panel.png)
+
+- Touch a row to choose that station (to answer a CQ, for example).
+- Buttons: [CLOSE] closes the panel, [FT8] the mode (FT8/FT4), [CQ] calls CQ, [STOP TX] stops transmitting, [SET] the settings.
+- The settings (call sign, grid, offset from UTC, transmit audio frequency, retries, limit of transmissions, log, preset, starting mode) are changed with [SET] and saved in `FT8.SET` on the SD card.
+
+## Transmitting
+
+- The FT8/FT4 audio is sent through the radio's voice-TX memory. Frequency and mode are set the way the radio's own controls set them; the transmit range is never touched.
+- Before transmitting the app checks whether the channel is busy, and every transmission stops by a time limit.
+
+## On the IC-7300
+
+- An [FT8] button appears at the top right of the mode list (touch the mode at the top left). It loads the radio's preset "2: FT8" and starts; pressed again, it stops and puts the earlier preset back.

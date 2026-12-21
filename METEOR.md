@@ -1,3 +1,7 @@
+**[日本語](#日本語) | [English](#english)**
+
+<a id="日本語"></a>
+
 # METEOR（流星群）
 
 流星群の極大を時刻の順に、画面の下の帯に出します。流星エコーの数え（ECHO）もできます。送信はしません。
@@ -26,3 +30,36 @@
 
 - `IC-705\METEOR\SHOWERS.BIN`（`tools/meteor` で作る。IAU MDC と NASA MEO Report 13 のデータ）。
 - 位置は GPS、なければ設定の緯度・経度（IC-7300 は設定だけ）。
+
+---
+
+<a id="english"></a>
+
+# METEOR (meteor showers)
+
+Shows the maxima of meteor showers in time order in a band at the bottom of the screen. It can also count meteor echoes (ECHO). It never transmits.
+
+> The screens were taken in the IC-705 emulator.
+
+![The METEOR band](images/meteor_band.png)
+
+## The band
+
+- It opens on the nearest maximum to come. [▲] goes to the past, [▼] to the future.
+- Each row: the local date and time of the maximum, the shower's code (* daytime shower), the strength (? when unknown), the radiant's altitude at the maximum where you are, day (D) / twilight (T) / night (N).
+- On the left a sky chart (the radiant and the sun at the maximum). Touch it for the sky now.
+
+## DETAIL
+
+![METEOR detail](images/meteor_detail.png)
+
+- [DETAIL] shows a 24-hour graph of the radiant's altitude and the time it is highest.
+
+## ECHO (counting meteor echoes)
+
+- The third touch on the chart on the left opens ECHO. Choosing a frequency from the list sets the radio's frequency, band and mode, counts the echoes and writes them to `IC-705\METEOR\ECHO.CSV`.
+
+## Data on the SD card
+
+- `IC-705\METEOR\SHOWERS.BIN` (made by `tools/meteor`, from IAU MDC and NASA MEO Report 13 data).
+- The position is the GPS's, else the latitude and longitude in the settings (only the settings on the IC-7300).
