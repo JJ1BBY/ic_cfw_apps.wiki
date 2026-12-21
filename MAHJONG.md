@@ -16,6 +16,17 @@
 - CONTINUE（途中の対局の続き）、NEW GAME、RULES、HIGH SCORES、DV TABLE（IC-7300 では FM TABLE）。
 - EXIT で閉じます（対局は保存されます）。
 
+## 対局（全画面）
+
+![MAHJONG の全画面（対局の始まり）](images/mahjong_full.png)
+
+- 上の帯：場（東 1 など）、本場、供託、ドラ、残りの牌の数。その下に 3 人の CPU の点数、真ん中に自分の点数。
+- 下に自分の手牌。引いた牌（DRAW）は右の端に黄色の枠で出ます。
+
+![鳴くかを聞く箱](images/mahjong_call.png)
+
+- ほかの人が捨てた牌で鳴ける（ポン、チー、カン、ロン）ときは、箱で聞きます。MULTI か指で選びます。
+
 ## 対局（半分の画面）
 
 ![MAHJONG の半分の画面](images/mahjong_half.png)
@@ -47,6 +58,17 @@ Riichi mahjong, you against 3 CPU players. You can also play 4 players with othe
 - Turn MULTI to choose, press it to decide.
 - CONTINUE (the saved game), NEW GAME, RULES, HIGH SCORES, DV TABLE (FM TABLE on the IC-7300).
 - EXIT closes it (the game is saved).
+
+## A game (whole screen)
+
+![MAHJONG on the whole screen (the start of a game)](images/mahjong_full.png)
+
+- The top bar: the round (EAST 1 and so on), honba, riichi sticks, dora, the tiles left. Below it the 3 CPU players' points, and yours in the middle.
+- Your hand at the bottom. The tile drawn (DRAW) is at the right end, in a yellow frame.
+
+![The call box](images/mahjong_call.png)
+
+- When a tile another player discards can be called (pon, chi, kan, ron), a box asks. Choose with MULTI or by touch.
 
 ## A game (half screen)
 
