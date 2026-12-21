@@ -1,6 +1,6 @@
 **[日本語](#日本語) | [English](#english)**
 
-<a id="日本語"></a>
+## 日本語
 
 # ic_cfw_apps のアプリの使い方
 
@@ -41,7 +41,7 @@
 
 ---
 
-<a id="english"></a>
+## English
 
 # How to use the ic_cfw_apps apps
 

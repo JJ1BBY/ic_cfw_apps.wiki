@@ -1,6 +1,6 @@
 **[日本語](#日本語) | [English](#english)**
 
-<a id="日本語"></a>
+## 日本語
 
 # MAHJONG（4 人麻雀）
 
@@ -32,7 +32,7 @@
 
 ---
 
-<a id="english"></a>
+## English
 
 # MAHJONG (4-player mahjong)
 

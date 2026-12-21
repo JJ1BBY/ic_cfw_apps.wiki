@@ -1,6 +1,6 @@
 **[日本語](#日本語) | [English](#english)**
 
-<a id="日本語"></a>
+## 日本語
 
 # FT8 / FT4
 
@@ -37,7 +37,7 @@
 
 ---
 
-<a id="english"></a>
+## English
 
 # FT8 / FT4
 

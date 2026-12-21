@@ -1,6 +1,6 @@
 **[日本語](#日本語) | [English](#english)**
 
-<a id="日本語"></a>
+## 日本語
 
 # METEOR（流星群）
 
@@ -33,7 +33,7 @@
 
 ---
 
-<a id="english"></a>
+## English
 
 # METEOR (meteor showers)
 

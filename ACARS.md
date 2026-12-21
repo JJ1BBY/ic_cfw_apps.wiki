@@ -1,6 +1,6 @@
 **[日本語](#日本語) | [English](#english)**
 
-<a id="日本語"></a>
+## 日本語
 
 # ACARS RX List
 
@@ -32,7 +32,7 @@ AM で受けた音から、航空機の ACARS（VHF、2400 bps）の電文を取
 
 ---
 
-<a id="english"></a>
+## English
 
 # ACARS RX List
 

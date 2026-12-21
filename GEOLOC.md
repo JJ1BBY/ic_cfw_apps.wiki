@@ -1,6 +1,6 @@
 **[日本語](#日本語) | [English](#english)**
 
-<a id="日本語"></a>
+## 日本語
 
 # 位置表示（GEOLOC）
 
@@ -22,7 +22,7 @@
 
 ---
 
-<a id="english"></a>
+## English
 
 # Position display (GEOLOC)
 

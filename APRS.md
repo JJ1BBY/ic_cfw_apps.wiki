@@ -1,6 +1,6 @@
 **[日本語](#日本語) | [English](#english)**
 
-<a id="日本語"></a>
+## 日本語
 
 # APRS（RX / MSG / PLUS / IGATE）
 
@@ -55,7 +55,7 @@ FM で受けた音から APRS（1200 bps）のパケットを取り出し、画�
 
 ---
 
-<a id="english"></a>
+## English
 
 # APRS (RX / MSG / PLUS / IGATE)
 
