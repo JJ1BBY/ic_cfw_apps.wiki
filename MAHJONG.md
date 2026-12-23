@@ -34,7 +34,6 @@
 
 - 卓を開き、3 局が入って、上がるまでの約 2 分 20 秒です。卓を開いた局の画面です。
 - エミュレーター 4 台を DV でつないで撮りました。4 局とも人の席ですが、打っているのは台本です。早く上がる配牌を選んであります。コールサインは仮のものです。
-- 席の名前に出るコールサインは、次の版からの表示です。
 
 ## 対局（半分の画面）
 
@@ -86,7 +85,6 @@ Riichi mahjong, you against 3 CPU players. You can also play 4 players with othe
 
 - About 2 minutes 20 seconds: a table is opened, 3 stations join, and the hand is played to a win. The screen is that of the station that opened the table.
 - Taken with 4 emulators linked over DV. All 4 seats are players' seats, played by a script; a deal that is won early was chosen. The call signs are made up.
-- The call signs beside the seats come with the next version.
 
 ## A game (half screen)
 
