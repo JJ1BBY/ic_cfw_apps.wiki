@@ -35,6 +35,17 @@
 - 卓を開き、3 局が入って、上がるまでの約 2 分 20 秒です。卓を開いた局の画面です。
 - エミュレーター 4 台を DV でつないで撮りました。4 局とも人の席ですが、打っているのは台本です。早く上がる配牌を選んであります。コールサインは仮のものです。
 
+### チャットをしながらの対局（開発中）
+
+> **チャット機能は開発中です。** 画面や動きは変わることがあります。
+
+![チャットをしながらの DV の卓](images/mahjong_dv_chat.gif)
+
+- 真ん中の帯に、最後の 1 行が出ます。帯に触ると、定型文を選ぶか、カナ・英数字で 16 文字まで打てます。
+- 動画の筋：「ﾊｼﾞﾒﾃ ﾃﾞｽ」と言う親に、みんなが優しくしたところ……。
+- エミュレーター 4 台を DV でつないで撮りました。打ち方もチャットも台本で、配牌は選んであります。コールサインは仮のものです。
+- 白い丸は、指で触った所が分かるように動画に足したもので、無線機の画面には出ません。
+
 ## 対局（半分の画面）
 
 ![MAHJONG の半分の画面](images/mahjong_half.png)
@@ -85,6 +96,17 @@ Riichi mahjong, you against 3 CPU players. You can also play 4 players with othe
 
 - About 2 minutes 20 seconds: a table is opened, 3 stations join, and the hand is played to a win. The screen is that of the station that opened the table.
 - Taken with 4 emulators linked over DV. All 4 seats are players' seats, played by a script; a deal that is won early was chosen. The call signs are made up.
+
+### A game with chat (in development)
+
+> **The chat is still in development.** Its screens and behaviour may change.
+
+![A DV table with chat](images/mahjong_dv_chat.gif)
+
+- The bar in the middle shows the last line. Touch it to pick a set phrase, or to type up to 16 characters (katakana, letters, digits).
+- The story: the dealer says "my first time", the others promise to go easy. The dealer asks "what is riichi?", and declares riichi on the very next turn. "You DO know!" ... The one who pays for it: "QRT". The dealer: "beginner's luck".
+- Taken with 4 emulators linked over DV. The play and the chat are scripted, and the deal was chosen. The call signs are made up.
+- The white circle shows where the finger touches; it was added to the video and is not on the radio's screen.
 
 ## A game (half screen)
 
